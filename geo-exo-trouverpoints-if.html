@@ -88,7 +88,8 @@ $\Box$
 <script>var ggb_trouverpoints_onload = function(ggb_trouverpoints_applet) {
 ggb_trouverpoints_applet.setCoordSystem(-3, 3, -3, 3);
 ggb_trouverpoints_applet. showResetIcon(true);
-listeners(ggb_trouverpoints_applet)};
+if (typeof listeners === "function") { listeners(ggb_trouverpoints_applet); }
+};
 var ggb_trouverpoints_params = {
 filename:"external/code/geogebra/exo-trouverpoints.ggb",
 playButton: true,

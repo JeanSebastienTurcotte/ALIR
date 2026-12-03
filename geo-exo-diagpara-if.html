@@ -88,7 +88,8 @@ $\Box$
 <script>var ggb_diagpara_onload = function(ggb_diagpara_applet) {
 ggb_diagpara_applet.setCoordSystem(-3, 3, -3, 3);
 ggb_diagpara_applet. showResetIcon(true);
-listeners(ggb_diagpara_applet)};
+if (typeof listeners === "function") { listeners(ggb_diagpara_applet); }
+};
 var ggb_diagpara_params = {
 filename:"external/code/geogebra/exo-diagpara.ggb",
 playButton: true,

@@ -88,7 +88,8 @@ $\Box$
 <script>var ggb_vecgeo3d_onload = function(ggb_vecgeo3d_applet) {
 ggb_vecgeo3d_applet.setCoordSystem(-5, 10, -5, 10, -5, 10);
 ggb_vecgeo3d_applet. showResetIcon(true);
-listeners(ggb_vecgeo3d_applet)};
+if (typeof listeners === "function") { listeners(ggb_vecgeo3d_applet); }
+};
 var ggb_vecgeo3d_params = {
 filename:"external/code/geogebra/exo-norm3.ggb",
 playButton: true,
